@@ -56,6 +56,7 @@ function Navbar({ dispatchLogout }) {
     { name: 'Modules', path: '/modules/view-all' },
     { name: 'Users', path: '/users/view-all' },
     { name: 'Plans', path: '/plans/view-all' },
+    { name: 'Links', path: '/links' },
     { name: 'Notifications', path: '/notifications' }
     // { 
     //   name: 'Content', 

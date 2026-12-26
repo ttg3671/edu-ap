@@ -18,6 +18,7 @@ import Lessons from './pages/Lessons';
 import UploadVideo from './pages/UploadVideo';
 import Users from './pages/Users';
 import Notifications from './pages/Notifications';
+import Links from './pages/Links';
 import ProtectedRoute from './components/ProtectedRoute';
 
 function App({ currentUser }) {
@@ -178,6 +179,14 @@ function App({ currentUser }) {
         element={
           <ProtectedRoute>
             <Notifications />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path="/links"
+        element={
+          <ProtectedRoute>
+            <Links />
           </ProtectedRoute>
         }
       />
